@@ -30,10 +30,10 @@ PATCH_VBMETA_FLAG=auto;
 # import functions/variables and setup patching - see for reference (DO NOT REMOVE)
 . tools/ak3-core.sh
 ui_print " "
-ui_print "SuiKernel"
-ui_print "Hoshimachi Suisei X Kanagawa Yamada"
+ui_print "Aetherium GKI Kernel"
+ui_print "4.0 Singularity"
 ui_print " "
-ui_print "By: Kanagawa Yamada"
+ui_print "By: kaminarich"
 ui_print " "
 # check kernel version
 kernel_version=$(cat /proc/version | awk -F '-' '{print $1}' | awk '{print $3}')
